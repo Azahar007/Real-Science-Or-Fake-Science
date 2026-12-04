@@ -1,2 +1,2 @@
-# sturdy-funicular
-Christmas Dinner puzzle 
+# sturdy-Real science or fake science 
+
